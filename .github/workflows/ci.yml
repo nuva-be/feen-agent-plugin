@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Front matter and manifests parse
+        run: |
+          pip install -q pyyaml
+          python - <<'PY'
+          import json, pathlib, yaml
+          for p in [".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", ".mcp.json"]:
+              json.loads(pathlib.Path(p).read_text())
+          for p in sorted(pathlib.Path(".").glob("[asc]*/**/*.md")):
+              head = yaml.safe_load(p.read_text().split("---")[1])
+              assert head.get("description"), p
+              print("ok", p)
+          PY

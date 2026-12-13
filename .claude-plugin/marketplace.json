@@ -1,0 +1,17 @@
+{
+  "name": "feen",
+  "owner": {
+    "name": "Nuva",
+    "url": "https://github.com/nuva-be"
+  },
+  "metadata": {
+    "description": "Feen, the Belgian invoicing and bookkeeping app, in Claude."
+  },
+  "plugins": [
+    {
+      "name": "feen",
+      "source": "./",
+      "description": "Feen's MCP server with skills, commands and an agent to use it well."
+    }
+  ]
+}

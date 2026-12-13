@@ -1,0 +1,22 @@
+{
+  "name": "feen",
+  "version": "0.1.0",
+  "description": "Work with Feen, the Belgian invoicing and bookkeeping app, from Claude: connects Feen's MCP server and adds skills, commands and an agent that know how to use it.",
+  "homepage": "https://www.feen.be",
+  "repository": "https://github.com/nuva-be/feen-agent-plugin",
+  "license": "MIT",
+  "author": {
+    "name": "Nuva",
+    "url": "https://github.com/nuva-be"
+  },
+  "keywords": [
+    "feen",
+    "invoicing",
+    "bookkeeping",
+    "belgium",
+    "vat",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://www.feen.be/privacy",
+  "icon": ".claude-plugin/icon.png"
+}
